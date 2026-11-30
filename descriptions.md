@@ -21,4 +21,19 @@
 ## training01.png
 - 분류: 훈련
 - 세부 설명: 성태혁이 훈련에 임하는 모습
-- 이미지 URL: 
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/training01.png
+
+## training02.png
+- 분류: 훈련
+- 세부 설명: 우채민이 훈련에 임하는 모습
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/training02.png
+
+## training03.png
+- 분류: 훈련
+- 세부 설명: 장우현이 훈련에 임하는 모습
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/training03.png
+
+## training04.png
+- 분류: 훈련
+- 세부 설명: 강민석이 훈련에 임하는 모습
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/training04.png
