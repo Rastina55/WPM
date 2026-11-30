@@ -37,3 +37,23 @@
 - 분류: 훈련
 - 세부 설명: 강민석이 훈련에 임하는 모습
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/training04.png
+
+## mission01.png
+- 분류: 임무
+- 세부 설명: 성태혁이 임무에 나가 임하는 모습
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/mission01.png
+
+## mission02.png
+- 분류: 임무
+- 세부 설명: 우채민이 임무에 나가 임하는 모습
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/mission02.png
+
+## mission03.png
+- 분류: 임무
+- 세부 설명: 장우현이 임무에 나가 임하는 모습
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/mission03.png
+
+## mission04.png
+- 분류: 임무
+- 세부 설명: 강민석이 임무에 나가 임하는 모습
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/mission04.png
