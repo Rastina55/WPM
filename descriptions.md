@@ -177,3 +177,23 @@
 - 분류: 장소
 - 세부 설명: 특수 1팀의 임무지 - 건물 붕괴 현장
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place12.png
+
+## place13.png
+- 분류: 장소
+- 세부 설명: 특수 1팀의 임무지 - 산불 및 산악 구조 현장
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place13.png
+
+## place14.png
+- 분류: 장소
+- 세부 설명: 특수 1팀의 임무지 - 호위 임무 수행지
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place14.png
+
+## place15.png
+- 분류: 장소
+- 세부 설명: 특수 1팀의 임무지 - 초능력 연구시설
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place15.png
+
+## place16.png
+- 분류: 장소
+- 세부 설명: 특수 1팀의 임무지 - 공항
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place16.png
