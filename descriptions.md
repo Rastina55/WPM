@@ -197,3 +197,23 @@
 - 분류: 장소
 - 세부 설명: 특수 1팀의 임무지 - 공항
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place16.png
+
+## place17.png
+- 분류: 장소
+- 세부 설명: 특수 1팀의 임무지 - 항만
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place17.png
+
+## place18.png
+- 분류: 장소
+- 세부 설명: 특수 1팀의 임무지 - 도심 번화가
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place18.png
+
+## place19.png
+- 분류: 장소
+- 세부 설명: 고깃집 - 특수 1팀의 회식 장소
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place19.png
+
+## place20.png
+- 분류: 장소
+- 세부 설명: WPM 본부의 의무실
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place20.png
