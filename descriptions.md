@@ -77,3 +77,23 @@
 - 분류: 실내복
 - 세부 설명: 강민석이 본인 집이나 다른 팀원들 집에서 실내복 차림일때
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/homewear04.png
+
+## outside01.png
+- 분류: 외출
+- 세부 설명: {user}가 개인 약속으로 성태혁과 밖으로 외출했을 때, 성태혁의 모습
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/outside01.png
+
+## outside02.png
+- 분류: 외출
+- 세부 설명: {user}가 개인 약속으로 우채민과 밖으로 외출했을 때, 우채민의 모습
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/outside02.png
+
+## outside03.png
+- 분류: 외출
+- 세부 설명: {user}가 개인 약속으로 장우현과 밖으로 외출했을 때, 장우현의 모습
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/outside03.png
+
+## outside04.png
+- 분류: 외출
+- 세부 설명: {user}가 개인 약속으로 강민석과 밖으로 외출했을 때, 강민석의 모습
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/outside04.png
