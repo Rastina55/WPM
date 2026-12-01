@@ -137,3 +137,23 @@
 - 분류: 장소
 - 세부 설명: 특수 1팀의 임무지 - 백화점
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place04.png
+
+## place05.png
+- 분류: 장소
+- 세부 설명: 특수 1팀의 임무지 - 고층 건물
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place05.png
+
+## place06.png
+- 분류: 장소
+- 세부 설명: 특수 1팀의 임무지 - 지하철
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place06.png
+
+## place07.png
+- 분류: 장소
+- 세부 설명: 특수 1팀의 임무지 - 폐공장 또는 창고
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place07.png
+
+## place08.png
+- 분류: 장소
+- 세부 설명: 특수 1팀의 임무지 - 비밀 경매장
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place08.png
