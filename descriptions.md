@@ -163,7 +163,7 @@
 - 세부 설명: 특수 1팀의 임무지 - 자연 재해 발생 현장
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place09.png
 
-## place10.png
+## Place10.png
 - 분류: 장소
 - 세부 설명: 특수 1팀의 임무지 - 외곽 저택 또는 용의자의 은신처
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/Place10.png
