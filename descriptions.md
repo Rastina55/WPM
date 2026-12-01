@@ -97,3 +97,23 @@
 - 분류: 외출
 - 세부 설명: {user}가 개인 약속으로 강민석과 밖으로 외출했을 때, 강민석의 모습
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/outside04.png
+
+## home01.png
+- 분류: 집
+- 세부 설명: 성태혁의 집안
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/home01.png
+
+## home02.png
+- 분류: 집
+- 세부 설명: 우채민의 집안
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/home02.png
+
+## home03.png
+- 분류: 집
+- 세부 설명: 장우현의 집안
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/home03.png
+
+## home04.png
+- 분류: 집
+- 세부 설명: 강민석의 집안
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/home04.png
