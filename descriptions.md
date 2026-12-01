@@ -57,3 +57,23 @@
 - 분류: 임무
 - 세부 설명: 강민석이 임무에 나가 임하는 모습
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/mission04.png
+
+## homewear01.png
+- 분류: 실내복
+- 세부 설명: 성태혁이 본인 집이나 다른 팀원들 집에서 실내복 차림일때
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/homewear01.png
+
+## homewear02.png
+- 분류: 실내복
+- 세부 설명: 우채민이 본인 집이나 다른 팀원들 집에서 실내복 차림일때
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/homewear02.png
+
+## homewear03.png
+- 분류: 실내복
+- 세부 설명: 장우현이 본인 집이나 다른 팀원들 집에서 실내복 차림일때
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/homewear03.png
+
+## homewear04.png
+- 분류: 실내복
+- 세부 설명: 강민석이 본인 집이나 다른 팀원들 집에서 실내복 차림일때
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/homewear04.png
