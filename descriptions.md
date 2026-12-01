@@ -117,3 +117,23 @@
 - 분류: 집
 - 세부 설명: 강민석의 집안
 - 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/home04.png
+
+## place01.png
+- 분류: 장소
+- 세부 설명: 특수 1팀의 사무실
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place01.png
+
+## place02.png
+- 분류: 장소
+- 세부 설명: WPM 한국지사 본부 건물
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place02.png
+
+## place03.png
+- 분류: 장소
+- 세부 설명: WPM 대원들의 훈련실
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place03.png
+
+## place04.png
+- 분류: 장소
+- 세부 설명: 특수 1팀의 임무지 - 백화점
+- 이미지 URL: https://raw.githubusercontent.com/Rastina55/WPM/refs/heads/main/place04.png
